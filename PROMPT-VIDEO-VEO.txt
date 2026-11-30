@@ -1,0 +1,36 @@
+PROMPT VIDEO PEMBUKA — WEBSITE SOMFY v5
+=======================================
+Tool: Gemini (Veo 3.1) / Google Flow, mode "Frames to Video" (frame awal + frame akhir).
+Setelan: 16:9, 1080p, 8 detik, TANPA suara/musik.
+Foto ada di: DATA FOR SOMFY\SOMFLY\
+Simpan hasil sebagai klip-1.mp4, klip-2.mp4, klip-3.mp4, lalu kirim ke chat Claude.
+
+Aturan untuk semua klip (sudah termasuk di tiap prompt):
+- satu shot tanpa potongan, kamera bergerak pelan dan rata (tidak goyang, tidak zoom digital)
+- bangunan, warna, lampu, dan tanaman tidak berubah bentuk
+- tanpa orang, tanpa mobil bergerak, tanpa teks/logo
+
+---------------------------------------------------------------
+KLIP 1 — dari langit ke rumah
+Frame awal : Gambar rumah 1.jpg
+Frame akhir: Gambar rumah 1 depan.jpg
+Prompt:
+Single continuous cinematic shot at blue-hour dusk. The camera starts low, looking up at the cantilevered concrete upper floor with timber louvres, then slowly cranes down and pulls back in one smooth arc until the full front facade of the modern two-storey tropical house is centered, gate and lawn in the foreground. Warm interior lights glow, soft sky gradient, palm trees sway very gently. Steady gimbal motion, constant speed, no cuts, no camera shake. Architecture, materials and lighting stay exactly the same. No people, no text.
+
+---------------------------------------------------------------
+KLIP 2 — mendekat ke pintu
+Frame awal : Gambar rumah 1 depan.jpg
+Frame akhir: Gambar rumah 1 bagian pintu dan kaca.jpg
+Prompt:
+Single continuous cinematic dolly-in at blue-hour dusk. The camera glides forward at eye level through the open gate, along the stone path, toward the tall timber pivot door and the large glass window under the wooden soffit with warm downlights. Through the glass we see the warmly lit living room with sheer white curtains. Smooth steady gimbal, constant slow speed, no cuts, no shake. Keep the facade, stone wall, plants and lights identical. No people, no text.
+
+---------------------------------------------------------------
+KLIP 3 — pintu terbuka, masuk ke dalam
+Frame awal : Gambar rumah 1 bagian pintu dan kaca.jpg
+Frame akhir: Gambar rumah 1 bagian pintu terbuka.jpg
+Prompt:
+Single continuous cinematic shot at blue-hour dusk. The tall timber pivot door slowly swings open on its own while the camera keeps gliding forward and slightly right, revealing the bright interior: living room with cream sofas, dining table and a sculptural pendant light, floor-to-ceiling glass with sheer white curtains. Smooth steady gimbal, constant slow speed, no cuts, no shake. Architecture and lighting stay identical. No people, no text.
+
+---------------------------------------------------------------
+KLIP 4 — menyusul (frame akhir = render ruangan 3D dari Claude,
+supaya video menyambung mulus ke ruangan 360°)

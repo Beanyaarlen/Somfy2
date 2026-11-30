@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruang 360° — gorden &amp; tirai Somfy di dalam rumah</title>
+<meta name="description" content="Lihat empat ruangan 360°: ruang tamu, kamar tidur, ruang makan &amp; dapur, dan ruang kerja. Tutup gorden atau turunkan tirai, lalu lihat cahaya dari luar berubah.">
+<meta name="theme-color" content="#0f1d26">
+<link rel="stylesheet" href="css/style.css">
+</head><body data-nav="dark">
+<a class="skip" href="#isi">Langsung ke isi</a>
+<header class="nav is-solid" id="nav">
+  <a class="brand" href="index.html" aria-label="Somfy Indonesia — beranda">
+    <img class="brand__logo" src="assets/somfy-logo.svg" alt="" onerror="this.remove()">
+    <span class="brand__word">SOMFY</span><span class="brand__sub">Indonesia</span>
+  </a>
+  <nav class="nav__links" aria-label="Navigasi utama">
+    <a href="index.html">Beranda</a>
+    <a href="glydea.html">Glydea™ ULTRA</a>
+    <a href="movelite.html">Movelite™</a>
+    <a href="bandingkan.html">Bandingkan</a>
+    <a href="kontrol.html">Kontrol</a>
+    <a href="ruang360.html" aria-current="page" class="is-active">Ruang 360°</a>
+  </nav>
+  <a class="btn btn--pill btn--gold nav__cta" href="#konsultasi">Konsultasi</a>
+  <button class="nav__burger" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<main id="isi" class="r5page">
+  <h1 class="sr">Ruang 360°</h1>
+  <div class="r5 r360" data-room="tamu" data-mode="full"></div>
+  <noscript><p class="wrap">Ruang 360° membutuhkan JavaScript dan WebGL.</p></noscript>
+</main>
+<script src="js/vendor/three/three.min.js"></script>
+<script src="js/vendor/three/GLTFLoader.js"></script>
+<script src="js/ruang360.js"></script>
+<script src="js/r360ui.js"></script>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search).get('r');
+    var el = document.querySelector('.r5');
+    if (q) el.dataset.room = q;
+    R360UI.init(el);
+  })();
+</script>
+</body>
+</html>
